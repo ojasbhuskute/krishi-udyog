@@ -1,0 +1,139 @@
+/* YourCrops.css */
+.your-crops-container {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 25px;
+  background: linear-gradient(135deg, #f0fff4, #e6f7ff);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1s ease;
+}
+
+.title {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.crop-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: space-between;
+}
+
+.input {
+  padding: 10px;
+  border: 2px solid #c8e6c9;
+  border-radius: 10px;
+  flex: 1 1 30%;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.input:focus {
+  border-color: #81c784;
+  box-shadow: 0 0 5px #66bb6a;
+  outline: none;
+}
+
+.add-btn {
+  background-color: #43a047;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.add-btn:hover {
+  transform: scale(1.05);
+  background-color: #388e3c;
+}
+
+.error {
+  color: red;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+.crop-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.crop-card {
+  background-color: #ffffff;
+  border: 2px solid #c8e6c9;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: slideIn 0.5s ease;
+  transition: transform 0.3s;
+}
+
+.crop-card:hover {
+  transform: translateY(-5px);
+}
+
+.crop-info {
+  font-size: 1.1rem;
+  color: #2e7d32;
+}
+
+.delete-btn {
+  background-color: #e53935;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #c62828;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  .crop-form {
+    flex-direction: column;
+  }
+
+  .input {
+    flex: 1 1 100%;
+  }
+}

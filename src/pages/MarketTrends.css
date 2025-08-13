@@ -1,0 +1,74 @@
+.market-trends-container {
+  padding: 2rem;
+  background: #e8f5e9;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(34, 139, 34, 0.1);
+}
+
+.trend-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.trend-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.trend-card {
+  background: #fff;
+  border-left: 6px solid #a5d6a7;
+  padding: 1.2rem;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 128, 0, 0.08);
+}
+
+.trend-card:hover {
+  transform: scale(1.03);
+}
+
+.trend-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #1b5e20;
+}
+
+.trend-card p {
+  margin: 0.2rem 0;
+  font-size: 0.95rem;
+}
+
+.trend-badge {
+  display: inline-block;
+  margin-top: 0.6rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.trend-card.up .trend-badge {
+  background: #c8e6c9;
+  color: #2e7d32;
+}
+
+.trend-card.down .trend-badge {
+  background: #ffcdd2;
+  color: #c62828;
+}
+
+.trend-card.stable .trend-badge {
+  background: #ffe0b2;
+  color: #ef6c00;
+}
+
+.updated-date {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: #777;
+}

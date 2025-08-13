@@ -1,0 +1,58 @@
+/* CropForm.css */
+
+.crop-form {
+  background-color: #e6f2d9; /* very light green */
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
+  box-shadow: inset 0 0 10px #c7d9a7;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.crop-form label {
+  display: block;
+  font-weight: 600;
+  color: #4a7c26; /* medium green */
+  margin-bottom: 0.4rem;
+  margin-top: 1rem;
+}
+
+.crop-form input[type="text"],
+.crop-form input[type="number"],
+.crop-form textarea {
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  border: 2px solid #8bc34a;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #2f5d27;
+  transition: border-color 0.3s ease;
+  resize: vertical;
+}
+
+.crop-form input[type="text"]:focus,
+.crop-form input[type="number"]:focus,
+.crop-form textarea:focus {
+  outline: none;
+  border-color: #4a7c26;
+  background-color: #f0f9e8;
+}
+
+.crop-form button {
+  margin-top: 1.8rem;
+  background-color: #4a7c26;
+  color: white;
+  font-weight: 700;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease;
+}
+
+.crop-form button:hover {
+  background-color: #2f5d27;
+}

@@ -1,0 +1,127 @@
+.weather-container {
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg, #e0f7fa, #e8f5e9);
+  min-height: 100vh;
+  text-align: center;
+}
+
+.weather-container h2 {
+  font-size: 2rem;
+  color: #2e7d32;
+  margin-bottom: 2rem;
+  animation: slideDown 1s ease-out;
+}
+
+.weather-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 2rem;
+  margin: 0 auto;
+  max-width: 500px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 1s ease-in;
+}
+
+.weather-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.weather-info img {
+  width: 100px;
+  height: 100px;
+  margin-right: 1rem;
+}
+
+.weather-details p {
+  font-size: 1.1rem;
+  margin: 0.3rem 0;
+  color: #333;
+  text-align: left;
+}
+
+.crop-suggestion {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #f1f8e9;
+  border-left: 5px solid #43a047;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.crop-suggestion h4 {
+  margin-bottom: 0.5rem;
+  color: #2e7d32;
+}
+
+.crop-suggestion p {
+  font-size: 1.1rem;
+  color: #33691e;
+}
+
+.status-msg {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.status-msg.error {
+  color: red;
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.city-search {
+  margin-bottom: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.city-search input {
+  padding: 8px;
+  width: 200px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.city-search button {
+  padding: 8px 16px;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.forecast-section {
+  margin-top: 30px;
+}
+
+.forecast-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.forecast-card {
+  background: #f5f5f5;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  width: 130px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
